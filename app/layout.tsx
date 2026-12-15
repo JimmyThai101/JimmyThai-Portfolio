@@ -13,9 +13,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Jimmy Thai | Software Developer",
+  title: "Jimmy Thai | Public Policy",
   description:
-    "Portfolio of Jimmy Thai, a computer engineering and computer science student building full-stack applications, automation tools, and AI-assisted systems.",
+    "Portfolio of Jimmy Thai, a B.S. in Public Policy student at USC. Side projects in apps and tools are included.",
 };
 
 export default function RootLayout({

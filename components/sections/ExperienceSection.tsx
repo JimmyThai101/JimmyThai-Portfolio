@@ -12,7 +12,7 @@ export default function ExperienceSection() {
         <SectionHeading
           id="experience-heading"
           title="Experience"
-          description="Roles where I have built and shipped software."
+          description="Software work I have done, kept here as extra context."
         />
 
         <ul className="space-y-8">

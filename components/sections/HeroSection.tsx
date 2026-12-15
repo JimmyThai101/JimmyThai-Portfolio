@@ -32,7 +32,7 @@ export default function HeroSection() {
 
         <div className="mt-10 flex flex-wrap gap-3">
           <Button href="#projects" variant="primary">
-            View My Projects
+            Side projects
           </Button>
           <Button href={profile.resumeUrl} variant="secondary" external>
             View Resume

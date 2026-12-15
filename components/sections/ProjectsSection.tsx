@@ -14,8 +14,8 @@ export default function ProjectsSection() {
       <div className="mx-auto max-w-5xl px-6 py-20 sm:py-24">
         <SectionHeading
           id="projects-heading"
-          title="Featured Projects"
-          description="Selected work in full-stack development, research tooling, and automation."
+          title="Side projects"
+          description="Apps and tools I build on the side. The policy degree is the main thing."
         />
 
         <div className="grid gap-8">

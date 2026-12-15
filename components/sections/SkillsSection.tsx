@@ -14,7 +14,7 @@ export default function SkillsSection() {
         <SectionHeading
           id="skills-heading"
           title="Skills"
-          description="Languages, frameworks, and tools I use regularly."
+          description="What I use when I build on the side."
         />
 
         <div className="grid gap-8 sm:grid-cols-2">

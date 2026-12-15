@@ -1,12 +1,12 @@
 export const profile = {
   name: "Jimmy Thai",
-  headline: "Computer Engineering and Computer Science Student",
+  headline: "B.S. in Public Policy",
   heroDescription:
-    "I build full-stack applications, automation tools, and AI-assisted research systems. I am interested in software engineering, artificial intelligence, and creating practical technology that solves real problems.",
+    "I am a Public Policy student at USC. I still build apps and tools on the side, and those projects are further down the page if you want them.",
   about:
-    "I am an incoming Computer Engineering and Computer Science student at USC. I enjoy building practical software — from full-stack apps and automation tools to AI-assisted research systems that make messy workflows easier to trust and review.",
+    "I am studying for a B.S. in Public Policy at USC. I care about how decisions get made, who they affect, and how to explain them in plain language.",
   aboutDetails:
-    "My experience includes web crawling, data processing, dashboard design, and STEM leadership. I like understanding how systems work end to end, improving inefficient processes, and turning ideas into polished products people can actually use.",
+    "The software work is extra. I have built full-stack apps, data tools, and small products, and that experience is still here — just not the main thing.",
   headshot: {
     src: "/images/jimmy-thai-headshot.png",
     alt: "Professional headshot of Jimmy Thai in a suit",
@@ -23,7 +23,7 @@ export const profile = {
     stories: [
       {
         title: "Santa Ana → USC",
-        body: "I am heading to USC for Computer Engineering and Computer Science. The pennant photo is from signing day at Santa Ana High School — that is the version of me that is not a GitHub profile.",
+        body: "I am at USC for a B.S. in Public Policy. The pennant photo is from signing day at Santa Ana High School — that is the version of me that is not a résumé line.",
       },
       {
         title: "Class of 2026",
